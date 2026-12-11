@@ -1,16 +1,8 @@
-<!-- ===================================================== -->
-<!--                  PROFILE BANNER                       -->
-<!-- ===================================================== -->
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=40&fontColor=ffffff&fontAlignY=35&animation=fadeIn" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=40&fontColor=ffffff&fontAlignY=35&animation=fadeIn" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=40&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="Pink GitHub banner"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=40&fontColor=ffffff&fontAlignY=35&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=40&fontColor=ffffff&fontAlignY=35&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=40&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="Header Banner"/>
 </picture>
-
-<!-- ===================================================== -->
-<!--                    INTRODUCTION                       -->
-<!-- ===================================================== -->
 
 <div align="center">
 
@@ -20,21 +12,17 @@
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/firozuu?style=for-the-badge&logo=github&color=EF93C4&labelColor=1a1b27)](https://github.com/firozuu)
-[![GitHub Stars](https://img.shields.io/github/stars/firozuu?style=for-the-badge&logo=github&color=F8BBD0&labelColor=1a1b27)](https://github.com/firozuu?tab=repositories)
-![Profile Views](https://komarev.com/ghpvc/?username=firozuu&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS)
+[![Followers](https://img.shields.io/github/followers/firozuu?style=for-the-badge&logo=github&color=EF93C4&labelColor=1a1b27)](https://github.com/firozuu)
+[![Stars](https://img.shields.io/github/stars/firozuu?style=for-the-badge&logo=github&color=F8BBD0&labelColor=1a1b27)](https://github.com/firozuu?tab=repositories)
+![Views](https://komarev.com/ghpvc/?username=firozuu&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS)
 
 <br/>
 
-*"Turning ideas into reality, one line of code at a time."*
+*Turning ideas into reality, one line of code at a time.*
 
 </div>
 
 ---
-
-<!-- ===================================================== -->
-<!--                      ABOUT ME                         -->
-<!-- ===================================================== -->
 
 <h2 align="center">🌸 About Me</h2>
 
@@ -52,8 +40,6 @@
 - 🤝 Open to collaborations and exciting opportunities.
 - ⚡ Believe in consistency, creativity, and continuous growth.
 
-<br/>
-
 **My Philosophy:**
 
 > Dream big. Stay curious. Keep building. Never stop learning.
@@ -62,7 +48,7 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="100%" alt="Developer coding animation"/>
+<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="100%" alt="Coding Animation"/>
 
 </td>
 </tr>
@@ -70,37 +56,29 @@
 
 ---
 
-<!-- ===================================================== -->
-<!--                     TECH STACK                        -->
-<!-- ===================================================== -->
-
 <h2 align="center">🛠️ Tech Stack & Tools</h2>
 
 <div align="center">
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,c&theme=light" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,c&theme=dark" />
 
 ### Frameworks & Libraries
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,bootstrap,tailwind&theme=light" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,bootstrap,tailwind&theme=dark" />
 
 ### Databases & Cloud
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,supabase&theme=light" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,supabase&theme=dark" />
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,linux&theme=light" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,linux&theme=dark" />
 
 </div>
 
 ---
-
-<!-- ===================================================== -->
-<!--                  GITHUB STATISTICS                    -->
-<!-- ===================================================== -->
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
@@ -118,10 +96,6 @@
 
 ---
 
-<!-- ===================================================== -->
-<!--                  ACTIVITY GRAPH                       -->
-<!-- ===================================================== -->
-
 <h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
@@ -132,59 +106,56 @@
 
 ---
 
-<!-- ===================================================== -->
-<!--                 CONTRIBUTION SNAKE                    -->
-<!-- ===================================================== -->
-
 <h2 align="center">🐍 My Contribution Journey</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/firozuu/firozuu/output/github-contribution-grid-snake-pink.svg" alt="Contribution Snake Animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/firozuu/firozuu/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
-<!--
-  IMPORTANT:
-  Create a GitHub Actions workflow at:
-  .github/workflows/snake.yml
+---
 
-  Use the following workflow to generate the contribution snake.
--->
+<h2 align="center">🌐 Let's Connect</h2>
 
-<details>
-<summary>⚙️ Click here to view GitHub Actions workflow</summary>
+<div align="center">
 
-Create `.github/workflows/snake.yml`:
+<a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27" alt="LinkedIn"/>
+</a>
 
-```yaml
-name: Generate Contribution Snake
+<a href="https://x.com/YOUR-X-USERNAME">
+<img src="https://img.shields.io/badge/X-Follow-F8BBD0?style=for-the-badge&logo=x&logoColor=white&labelColor=1a1b27" alt="X"/>
+</a>
 
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
+<a href="https://instagram.com/YOUR-INSTAGRAM-USERNAME">
+<img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1a1b27" alt="Instagram"/>
+</a>
 
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
+<a href="https://tiktok.com/@YOUR-TIKTOK-USERNAME">
+<img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=1a1b27" alt="TikTok"/>
+</a>
 
-    steps:
-      - name: Generate Snake Animation
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-pink.svg?palette=github-light&color_snake=ff69b4&color_dots=eeeeee,f8bbd0,ef93c4,ff69b4,ec4899
+<a href="https://youtube.com/@YOUR-YOUTUBE-USERNAME">
+<img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white&labelColor=1a1b27" alt="YouTube"/>
+</a>
 
-      - name: Deploy to Output Branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
+<a href="mailto:YOUR-EMAIL@example.com">
+<img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b27" alt="Email"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💗 Thanks for visiting my profile!
+
+**If you like my work, consider giving my repositories a ⭐**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" width="100%" alt="Footer Banner"/>
+
+</div>
+
+<!-- Made with 💗 by SHAIK MOHAMMAD FIROZ ANSARI -->
