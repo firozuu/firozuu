@@ -80,42 +80,6 @@
 
 ---
 
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=firozuu&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&rank_icon=github" alt="GitHub Stats"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firozuu&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" alt="Top Languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=firozuu&theme=transparent&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&currStreakNum=FF69B4&sideNums=FF69B4" alt="GitHub Streak"/>
-
-</div>
-
----
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=firozuu&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
-
-</div>
-
----
-
-<h2 align="center">🐍 My Contribution Journey</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/firozuu/firozuu/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
 <h2 align="center">🌐 Let's Connect</h2>
 
 <div align="center">
