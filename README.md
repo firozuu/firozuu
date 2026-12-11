@@ -8,7 +8,7 @@
 
 # Hey there, I'm SHAIK MOHAMMAD FIROZ ANSARI 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer+%F0%9F%92%BB;Tech+Enthusiast+%F0%9F%9A%80;Creative+Thinker+%F0%9F%92%A1;Always+Learning%2C+Always+Growing+%F0%9F%8C%B1" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=Software+Developer+%F0%9F%92%BB;Tech+Enthusiast+%F0%9F%9A%80;Creative+Thinker+%F0%9F%92%A1;Always+Learning%2C+Always+Growing+%F0%9F%8C%B1" alt="Typing SVG"/>
 
 <br/>
 
